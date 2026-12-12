@@ -1,3 +1,4 @@
+[English](README.en.md) | 日本語
 <img src="docs/icon.png" width="96" align="right" alt="icon">
 
 # CT Low-Dose Simulator
